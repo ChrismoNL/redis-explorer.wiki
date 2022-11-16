@@ -1,0 +1,3 @@
+Welcome to the Redis Explorer documentation.
+
+# THIS PROJECT IS STILL IN DEVELOPMENT AND THEREFORE NOT ALL FUNCTIONS WORK!
